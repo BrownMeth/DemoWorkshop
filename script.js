@@ -40,7 +40,7 @@
   const ball = {
     x: WIDTH / 2,
     y: HEIGHT / 2,
-    r: 8,
+    r: 12,    // increased ball size (was 8)
     speed: 5,
     vx: 5,
     vy: 0
@@ -218,7 +218,7 @@
   }
 
   function drawNet() {
-    ctx.fillStyle = 'rgba(102,224,255,0.08)';
+    ctx.fillStyle = 'rgba(159,215,255,0.12)';
     const step = 16;
     for (let y = 0; y < HEIGHT; y += step) {
       ctx.fillRect(WIDTH / 2 - 1, y + 4, 2, step / 2);
@@ -237,7 +237,7 @@
     drawNet();
 
     // paddles
-    ctx.fillStyle = '#66e0ff';
+    ctx.fillStyle = '#9fd7ff';
     roundRect(ctx, player.x, player.y, player.width, player.height, 6, true, false);
     roundRect(ctx, ai.x, ai.y, ai.width, ai.height, 6, true, false);
 
